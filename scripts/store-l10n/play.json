@@ -1,0 +1,17 @@
+{
+ "ja-JP": {"lang":"ja","caps":["3D京都を|ハングライダーで|飛ぶ","追ってくる|鬼から|逃げきれ","昭和の京都へ|タイムスリップ","42の名所で|アドバルーンを|割れ"]},
+ "en-US": {"lang":"en","caps":["Hang Glider Flight Over 3D Kyoto","Escape the Oni Chasing You","Time Travel to Old Kyoto","Pop Balloons at 42 Famous Sights"]},
+ "es-419": {"lang":"es","caps":["Vuela en ala delta sobre Kioto 3D","Escapa de los oni que te persiguen","Viaja en el tiempo al Kioto antiguo","Revienta globos en 42 lugares famosos"]},
+ "pt-BR": {"lang":"pt","caps":["Voe de asa-delta sobre Quioto 3D","Fuja dos oni que te perseguem","Viaje no tempo à Quioto antiga","Estoure balões em 42 pontos famosos"]},
+ "de-DE": {"lang":"de","caps":["Drachenflug über Kyoto in 3D","Entkomme den Oni-Verfolgern","Zeitreise ins alte Kyoto","Ballons an 42 Sehenswürdigkeiten"]},
+ "fr-FR": {"lang":"fr","caps":["Deltaplane au-dessus de Kyoto en 3D","Échappez aux oni qui vous poursuivent","Voyage dans le temps au vieux Kyoto","Éclatez des ballons sur 42 sites célèbres"]},
+ "it-IT": {"lang":"it","caps":["Vola in deltaplano su Kyoto in 3D","Sfuggi agli oni che ti inseguono","Viaggio nel tempo nella vecchia Kyoto","Scoppia palloni su 42 luoghi famosi"]},
+ "ko-KR": {"lang":"ko","caps":["3D 교토 행글라이더 비행","쫓아오는 오니를 피해라","옛 교토로 타임슬립","명소 42곳의 애드벌룬을 터뜨려라"]},
+ "zh-TW": {"lang":"zh-TW","caps":["駕駛滑翔翼|飛越3D京都","甩開|緊追不捨的鬼","穿越時空|回到昔日京都","打破42個|名勝上空的|氣球"]},
+ "id": {"lang":"id","caps":["Terbang Gantole di Atas Kyoto 3D","Kabur dari Oni yang Mengejarmu","Kembali ke Kyoto Tempo Dulu","Pecahkan Balon di 42 Tempat Terkenal"]},
+ "ru-RU": {"lang":"ru","caps":["Симулятор дельтаплана: Киото в 3D","Уходите от погони демонов","Путешествие в старый Киото","Лопайте шары над 42 местами"]},
+ "vi": {"lang":"vi","caps":["Bay dù lượn trên Kyoto 3D","Thoát khỏi lũ oni truy đuổi","Du hành về Kyoto xưa","Làm nổ bóng ở 42 địa danh"]},
+ "tr-TR": {"lang":"tr","caps":["3D Kyoto Üzerinde Delta Kanat Uçuşu","Seni Kovalayan Onilerden Kaç","Eski Kyoto’ya Zaman Yolculuğu","42 Ünlü Yerde Balon Patlat"]},
+ "th": {"lang":"th","caps":["บิน|แฮงไกลเดอร์|เหนือ|เกียวโต 3 มิติ","หนี|โอนิ|ที่|ไล่ตาม","ย้อนเวลา|สู่|เกียวโต|ยุคเก่า","ทำบอลลูน|แตก|ใน|42 สถานที่|ดัง"]},
+ "ar": {"lang":"ar","rtl":true,"caps":["طيران بالطائرة الشراعية فوق كيوتو ثلاثية الأبعاد","اهرب من الأوني الذين يطاردونك","سافر عبر الزمن إلى كيوتو القديمة","فرقع البالونات في 42 معلمًا شهيرًا"]}
+}
