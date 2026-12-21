@@ -15,7 +15,7 @@ import { createSky } from './sky.js';
 import { Fireworks } from './fireworks.js';
 import { People } from './people.js';
 import { Showa } from './showa.js';
-import { lang, L, spotName, applyStatic } from './i18n.js';
+import { lang, L, spotName, applyStatic, LANG_LIST } from './i18n.js';
 import { buildStage, STAGE, START_POINT } from './stage.js';
 import { Oni } from './oni.js';
 import { buildProps } from './props.js';
@@ -44,6 +44,7 @@ const settings = {
 	era: localStorage.getItem('kiyomizu-era') === 'showa' ? 'showa' : 'now',
 };
 applyStatic();
+$('opt-lang').innerHTML = LANG_LIST.map(([code, name]) => `<option value="${code}">${name}</option>`).join('');
 $('opt-lang').value = lang;
 $('opt-lang').addEventListener('change', (e) => {
 	localStorage.setItem('kiyomizu-lang', e.target.value);
@@ -603,7 +604,7 @@ plugin('App')?.addListener('backButton', () => {
 if (NATIVE) {
 	$('legal').classList.remove('hidden');
 	if (window.APP_VERSION && window.APP_VERSION !== 'dev') $('build-info').textContent = window.APP_VERSION;
-	if (lang === 'en') $('privacy-link').href = 'https://techgym.jp/privacy-policy-en/';
+	if (lang !== 'ja') $('privacy-link').href = 'https://techgym.jp/privacy-policy-en/';
 	ads.initDone.then(() => { if (ads.privacyOptionsRequired) $('ad-privacy').classList.remove('hidden'); });
 	$('ad-privacy').addEventListener('click', (e) => { e.preventDefault(); ads.showPrivacyOptions(); });
 	// 遊び方と案内は、キーではなく画面のボタンで説明する

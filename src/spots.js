@@ -44,6 +44,8 @@ export const SPOTS = [
 	{ name: '貴船神社', en: 'Kifune Shrine', lat: 35.12168, lon: 135.76284, agl: 35 },
 	{ name: '岡崎 琵琶湖疏水', en: 'Okazaki Lake Biwa Canal', lat: 35.01290, lon: 135.78470, agl: 25 },
 ];
+// 言語ごとの名所の名前 (src/lang/*.js の spots) はこの順番で並べる
+SPOTS.forEach((s, i) => { s.index = i; });
 
 // 上昇気流 (サーマル): 半径 r(m), 上昇速度 w(m/s)
 export const THERMALS = [

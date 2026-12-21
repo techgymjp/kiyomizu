@@ -530,3 +530,9 @@ body.app .screen { padding-bottom: 62px; }
 	padding-bottom: calc(16px + env(safe-area-inset-bottom));
 }
 body.app .screen { padding-bottom: calc(62px + env(safe-area-inset-bottom)); }
+
+/* ---------- 右から左に書く言語 (アラビア語) ---------- */
+/* 文章は右から左に並べるが、計器・数字・タイトルの KIYOMIZU は左から右のまま */
+html[dir='rtl'] #hud, html[dir='rtl'] #touch { direction: ltr; }
+html[dir='rtl'] #hud .pill, html[dir='rtl'] #message, html[dir='rtl'] #hint { unicode-bidi: plaintext; }
+html[dir='rtl'] h1 .l2, html[dir='rtl'] .score .v, html[dir='rtl'] #ranking td { direction: ltr; unicode-bidi: isolate; }
