@@ -1,0 +1,168 @@
+{
+ "ja-JP": {
+  "font": "Noto Sans JP",
+  "shots": "ja",
+  "title": "清水の舞台から：|3D京都を飛ぶ|ハングライダー|鬼ごっこ",
+  "caps": [
+   "本物の|清水の舞台から|ハングライダーで|ダイブ",
+   "実際の|地図データで|再現した|3Dの京都を|飛ぶ",
+   "空で|追いかけてくる|鬼から|逃げきれ",
+   "昭和初期の|京都へ|タイムスリップ"
+  ]
+ },
+ "en-US": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Kyoto Hang Glider Simulator",
+  "caps": [
+   "Leap off the real Kiyomizu stage on a hang glider",
+   "Fly over Kyoto rebuilt in 3D from real map data",
+   "Escape the oni chasing you through the sky",
+   "Time-slip to early Showa-era Kyoto"
+  ]
+ },
+ "es-419": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Ala delta en Kioto 3D",
+  "caps": [
+   "Lánzate en ala delta desde el escenario de Kiyomizu",
+   "Vuela sobre Kioto recreado en 3D con mapas reales",
+   "Escapa de los oni que te persiguen por el cielo",
+   "Viaja en el tiempo al Kioto de la era Showa"
+  ]
+ },
+ "pt-BR": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Asa-delta em Quioto 3D",
+  "caps": [
+   "Salte de asa-delta do palco de Kiyomizu",
+   "Voe sobre Quioto recriada em 3D com mapas reais",
+   "Fuja dos oni que te perseguem pelo céu",
+   "Viaje no tempo para a Quioto da era Showa"
+  ]
+ },
+ "de-DE": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Drachenflug-Simulator Kyoto",
+  "caps": [
+   "Spring mit dem Drachen von der Kiyomizu-Bühne",
+   "Fliege über Kyoto in 3D aus echten Kartendaten",
+   "Entkomme den Oni, die dich am Himmel jagen",
+   "Zeitreise ins Kyoto der frühen Showa-Zeit"
+  ]
+ },
+ "fr-FR": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Deltaplane à Kyoto 3D",
+  "caps": [
+   "Élancez-vous en deltaplane depuis la scène de Kiyomizu",
+   "Survolez Kyoto recréée en 3D à partir de vraies cartes",
+   "Échappez aux oni qui vous poursuivent dans le ciel",
+   "Voyagez dans le Kyoto de l'ère Showa"
+  ]
+ },
+ "it-IT": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Deltaplano a Kyoto 3D",
+  "caps": [
+   "Lanciati in deltaplano dal palco di Kiyomizu",
+   "Sorvola Kyoto ricreata in 3D da mappe reali",
+   "Sfuggi agli oni che ti inseguono nel cielo",
+   "Viaggia nel tempo nella Kyoto dell'era Showa"
+  ]
+ },
+ "ko-KR": {
+  "font": "Noto Sans KR",
+  "shots": "en",
+  "title": "교토 행글라이더 시뮬레이터",
+  "caps": [
+   "진짜 기요미즈 무대에서 행글라이더로 뛰어내려라",
+   "실제 지도 데이터로 재현한 3D 교토를 날자",
+   "하늘에서 쫓아오는 오니를 피해 도망쳐라",
+   "쇼와 초기의 교토로 타임슬립"
+  ]
+ },
+ "zh-TW": {
+  "font": "Noto Sans TC",
+  "shots": "en",
+  "title": "京都|滑翔翼|模擬器3D",
+  "caps": [
+   "從真實的|清水舞台|乘滑翔翼|一躍而下",
+   "飛越以|真實地圖資料|重現的|3D京都",
+   "甩開在空中|追趕你的鬼",
+   "穿越時空|回到|昭和初期的|京都"
+  ]
+ },
+ "id": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Simulator Gantole Kyoto",
+  "caps": [
+   "Terjun dengan gantole dari panggung Kiyomizu",
+   "Terbang di atas Kyoto 3D dari data peta asli",
+   "Kabur dari oni yang mengejarmu di langit",
+   "Kembali ke Kyoto era Showa awal"
+  ]
+ },
+ "ru-RU": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Киото: симулятор дельтаплана",
+  "caps": [
+   "Прыгни на дельтаплане со сцены храма Киёмидзу",
+   "Лети над Киото в 3D по реальным картам",
+   "Убегай от демонов-они в небе",
+   "Перенесись в Киото эпохи Сёва"
+  ]
+ },
+ "vi": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Kyoto: |Mô phỏng |Dù lượn",
+  "caps": [
+   "Nhảy dù lượn từ sân khấu Kiyomizu thật",
+   "Bay trên Kyoto 3D dựng từ bản đồ thật",
+   "Thoát khỏi lũ quỷ oni đuổi theo trên trời",
+   "Du hành thời gian về Kyoto thời Showa"
+  ]
+ },
+ "tr-TR": {
+  "font": "Noto Sans",
+  "shots": "en",
+  "title": "Kyoto Delta Kanat Simülatörü",
+  "caps": [
+   "Kiyomizu sahnesinden delta kanatla atla",
+   "Gerçek harita verileriyle 3D Kyoto üzerinde uç",
+   "Gökyüzünde seni kovalayan onilerden kaç",
+   "Showa dönemi Kyoto'suna zamanda yolculuk"
+  ]
+ },
+ "th": {
+  "font": "Noto Sans Thai",
+  "shots": "en",
+  "title": "เกียวโต: |จำลองร่อน|แฮงไกลเดอร์",
+  "caps": [
+   "กระโดด|ร่อน|แฮงไกลเดอร์|จาก|ระเบียง|วัด|คิโยมิสึ",
+   "บิน|เหนือ|เกียวโต |3 มิติ|จาก|ข้อมูล|แผนที่|จริง",
+   "หนี|ให้|พ้น|ยักษ์|โอนิ|ที่|ไล่ตาม|บนฟ้า",
+   "ย้อน|เวลา|สู่|เกียวโต|ยุค|โชวะ"
+  ]
+ },
+ "ar": {
+  "font": "Noto Sans Arabic",
+  "shots": "en",
+  "title": "كيوتو: محاكي الطائرة الشراعية",
+  "caps": [
+   "اقفز بالطائرة الشراعية من منصة معبد كيوميزو",
+   "حلّق فوق كيوتو ثلاثية الأبعاد من بيانات خرائط حقيقية",
+   "اهرب من وحوش الأوني التي تطاردك في السماء",
+   "سافر عبر الزمن إلى كيوتو في عصر شوا"
+  ],
+  "rtl": true
+ }
+}
