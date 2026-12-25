@@ -25,8 +25,10 @@ import { createAds } from './ads.js';
 const $ = (id) => document.getElementById(id);
 const TURBO_SEC = 5; // ターボ1つぶんの噴射時間
 const START_TURBOS = 1;
-// シェアするページ (ゲームの紹介記事)
-const SHARE_URL = 'https://techgym.jp/column/claude-code-game-kiyomizu/';
+// シェアするページ (Web 版のゲーム。GitHub Pages)
+const SHARE_URL = 'https://techgymjp.github.io/kiyomizu/';
+// シェアに付けるハッシュタグ (ゲームのタグと #techgym)
+const shareTags = () => [L('hashtag'), 'techgym'];
 // Android アプリ (Capacitor) で動いているか。Web 版では Capacitor がないので何もしない
 const NATIVE = !!window.Capacitor?.isNativePlatform?.();
 const plugin = (name) => (NATIVE ? window.Capacitor.Plugins?.[name] ?? null : null);
@@ -569,11 +571,11 @@ $('btn-share').addEventListener('click', async () => {
 	const share = plugin('Share');
 	if (share) {
 		try {
-			await share.share({ title: document.title, text: `${text} #${L('hashtag')}`, url, dialogTitle: L('shareDialog') });
+			await share.share({ title: document.title, text: `${text} ${shareTags().map((t) => `#${t}`).join(' ')}`, url, dialogTitle: L('shareDialog') });
 		} catch { /* キャンセル */ }
 		return;
 	}
-	open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}&hashtags=${encodeURIComponent(L('hashtag'))}`, '_blank');
+	open(`https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}&hashtags=${encodeURIComponent(shareTags().join(','))}`, '_blank');
 });
 
 // 別のアプリに切り替えたら一時停止して音を止める (広告の表示中は広告側が音を止めている)
